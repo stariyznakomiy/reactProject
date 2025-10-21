@@ -2,8 +2,10 @@ import logo from './assets/react.svg';
 import './App.css';
 export const App = () => {
 
+    // Императивный стиль
     const currentYear = new Date().getFullYear();
 
+    // Декларативный стиль
     return (
         <div className="App">
             <header className="App-header">
